@@ -4,7 +4,15 @@
 body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#fff6e5;
 font-family:"Fredoka","Trebuchet MS",system-ui,sans-serif;color:#2b3a55;text-align:center}
 main{padding:28px;max-width:420px} .k{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#e07a2f}
-h1{font-size:30px;margin:.2em 0 .6em} audio{width:100%} p{font-size:14px;color:#6b7280;margin-top:1.4em}
+h1{font-size:30px;margin:.2em 0 .6em} audio{width:100%} p{font-size:14px;color:#6b7280;margin-top:1.2em}
+button{margin-top:22px;font:inherit;font-size:20px;padding:14px 26px;border:0;border-radius:40px;background:#e07a2f;color:#fff;cursor:pointer}
+.f{font-size:12px}
 </style></head><body><main><div class="k">Case 10 · Riddle</div><h1>Who Came Last?</h1>
-<audio controls autoplay preload="auto" src="c9-q.mp3"></audio>
-<p>The Junior Case Club &middot; Tropl3 Studio</p></main></body></html>
+<audio id="a" controls autoplay preload="auto" src="c9-q.mp3"></audio>
+<button id="b" onclick="back()">&larr; Back to the book</button>
+<p>When the voice ends, you go back to the book by yourself.</p>
+<p class="f">The Junior Case Club &middot; Tropl3 Studio</p></main>
+<script>
+function back(){ if (history.length > 1) history.back(); else window.close(); }
+document.getElementById('a').addEventListener('ended', function(){ setTimeout(back, 1200); });
+</script></body></html>
